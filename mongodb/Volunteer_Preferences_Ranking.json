@@ -1,0 +1,73 @@
+[{
+  "response": "Flexible timings",
+  "count": 37,
+  "percentage": 75.5,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Weekdays during the day",
+  "count": 33,
+  "percentage": 67.3,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Weekends",
+  "count": 29,
+  "percentage": 59.2,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Evenings",
+  "count": 23,
+  "percentage": 46.9,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Online volunteering from home",
+  "count": 21,
+  "percentage": 42.9,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "One-off opportunities",
+  "count": 18,
+  "percentage": 36.7,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Opportunities for young people",
+  "count": 14,
+  "percentage": 28.6,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Term-time only",
+  "count": 13,
+  "percentage": 26.5,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Taster sessions",
+  "count": 10,
+  "percentage": 20.4,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Short-term opportunities",
+  "count": 10,
+  "percentage": 20.4,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Group volunteering",
+  "count": 10,
+  "percentage": 20.4,
+  "sample_size": 49,
+  "source_page": 30
+},{
+  "response": "Opportunities for under 16s",
+  "count": 4,
+  "percentage": 8.2,
+  "sample_size": 49,
+  "source_page": 30
+}]

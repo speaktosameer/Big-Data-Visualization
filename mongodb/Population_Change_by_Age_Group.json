@@ -1,0 +1,553 @@
+[{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 0,
+  "population_2022": 5834,
+  "population_2046": 6030.549,
+  "population_change": 196.54899999999998
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 1,
+  "population_2022": 6057,
+  "population_2046": 6198.502,
+  "population_change": 141.5020000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 2,
+  "population_2022": 6200,
+  "population_2046": 6382.212,
+  "population_change": 182.21200000000044
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 3,
+  "population_2022": 6496,
+  "population_2046": 6490.921,
+  "population_change": -5.0789999999997235
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 4,
+  "population_2022": 6726,
+  "population_2046": 6573.275,
+  "population_change": -152.72500000000036
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 5,
+  "population_2022": 6766,
+  "population_2046": 6639.202,
+  "population_change": -126.79799999999977
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 6,
+  "population_2022": 6982,
+  "population_2046": 6684.006,
+  "population_change": -297.9939999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 7,
+  "population_2022": 7144,
+  "population_2046": 6720.232,
+  "population_change": -423.76800000000003
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 8,
+  "population_2022": 7011,
+  "population_2046": 6757.292,
+  "population_change": -253.70799999999963
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 9,
+  "population_2022": 7198,
+  "population_2046": 6785.53,
+  "population_change": -412.47000000000025
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 10,
+  "population_2022": 7757,
+  "population_2046": 6842.93,
+  "population_change": -914.0699999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 11,
+  "population_2022": 7818,
+  "population_2046": 6904.522,
+  "population_change": -913.4780000000001
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 12,
+  "population_2022": 7673,
+  "population_2046": 6945.837,
+  "population_change": -727.1629999999996
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 13,
+  "population_2022": 7462,
+  "population_2046": 6967.039,
+  "population_change": -494.96100000000024
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 14,
+  "population_2022": 7478,
+  "population_2046": 6965.533,
+  "population_change": -512.4669999999996
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 15,
+  "population_2022": 7259,
+  "population_2046": 6976.199,
+  "population_change": -282.8010000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 16,
+  "population_2022": 6981,
+  "population_2046": 6981.261,
+  "population_change": 0.261000000000422
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 17,
+  "population_2022": 7073,
+  "population_2046": 6971.587,
+  "population_change": -101.41299999999956
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 18,
+  "population_2022": 6589,
+  "population_2046": 6610.698,
+  "population_change": 21.69800000000032
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 19,
+  "population_2022": 4252,
+  "population_2046": 3515.284,
+  "population_change": -736.7159999999999
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 20,
+  "population_2022": 4127,
+  "population_2046": 3307.947,
+  "population_change": -819.0529999999999
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 21,
+  "population_2022": 4530,
+  "population_2046": 3937.613,
+  "population_change": -592.3870000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 22,
+  "population_2022": 4977,
+  "population_2046": 4804.577,
+  "population_change": -172.42299999999977
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 23,
+  "population_2022": 5710,
+  "population_2046": 5481.524,
+  "population_change": -228.47599999999966
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 24,
+  "population_2022": 5846,
+  "population_2046": 5960.446,
+  "population_change": 114.44599999999991
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 25,
+  "population_2022": 5832,
+  "population_2046": 5923.42,
+  "population_change": 91.42000000000007
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 26,
+  "population_2022": 5712,
+  "population_2046": 6021.174,
+  "population_change": 309.174
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 27,
+  "population_2022": 5782,
+  "population_2046": 6130.081,
+  "population_change": 348.08100000000013
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 28,
+  "population_2022": 6056,
+  "population_2046": 6299.087,
+  "population_change": 243.08700000000044
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 29,
+  "population_2022": 6161,
+  "population_2046": 6524.183,
+  "population_change": 363.183
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 30,
+  "population_2022": 6564,
+  "population_2046": 6911.886,
+  "population_change": 347.8860000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 31,
+  "population_2022": 6948,
+  "population_2046": 7163.801,
+  "population_change": 215.80100000000039
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 32,
+  "population_2022": 6930,
+  "population_2046": 7440.602,
+  "population_change": 510.60199999999986
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 33,
+  "population_2022": 7092,
+  "population_2046": 7818.137,
+  "population_change": 726.1369999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 34,
+  "population_2022": 7434,
+  "population_2046": 8212.85,
+  "population_change": 778.8500000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 35,
+  "population_2022": 7211,
+  "population_2046": 8485.616,
+  "population_change": 1274.616
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 36,
+  "population_2022": 7290,
+  "population_2046": 8664.58,
+  "population_change": 1374.58
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 37,
+  "population_2022": 7362,
+  "population_2046": 8804.912,
+  "population_change": 1442.9120000000003
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 38,
+  "population_2022": 7403,
+  "population_2046": 9075.585,
+  "population_change": 1672.5849999999991
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 39,
+  "population_2022": 7617,
+  "population_2046": 8961.907,
+  "population_change": 1344.9069999999992
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 40,
+  "population_2022": 7813,
+  "population_2046": 9022.473,
+  "population_change": 1209.473
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 41,
+  "population_2022": 8141,
+  "population_2046": 9240.387,
+  "population_change": 1099.3870000000006
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 42,
+  "population_2022": 8071,
+  "population_2046": 9376.465,
+  "population_change": 1305.4650000000001
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 43,
+  "population_2022": 7913,
+  "population_2046": 9306.541,
+  "population_change": 1393.5409999999993
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 44,
+  "population_2022": 7597,
+  "population_2046": 9266.77,
+  "population_change": 1669.7700000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 45,
+  "population_2022": 7390,
+  "population_2046": 9272.529,
+  "population_change": 1882.5290000000005
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 46,
+  "population_2022": 7467,
+  "population_2046": 9332.186,
+  "population_change": 1865.1859999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 47,
+  "population_2022": 7402,
+  "population_2046": 9465.506,
+  "population_change": 2063.5059999999994
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 48,
+  "population_2022": 7528,
+  "population_2046": 9461.719,
+  "population_change": 1933.7189999999991
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 49,
+  "population_2022": 7944,
+  "population_2046": 9514.809,
+  "population_change": 1570.8089999999993
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 50,
+  "population_2022": 8133,
+  "population_2046": 9301.81,
+  "population_change": 1168.8099999999995
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 51,
+  "population_2022": 8146,
+  "population_2046": 9222.465,
+  "population_change": 1076.4650000000001
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 52,
+  "population_2022": 7741,
+  "population_2046": 9273.654,
+  "population_change": 1532.6540000000005
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 53,
+  "population_2022": 7912,
+  "population_2046": 9103.215,
+  "population_change": 1191.2150000000001
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 54,
+  "population_2022": 8050,
+  "population_2046": 9159.08,
+  "population_change": 1109.08
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 55,
+  "population_2022": 8334,
+  "population_2046": 9133.769,
+  "population_change": 799.7690000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 56,
+  "population_2022": 8042,
+  "population_2046": 8949.395,
+  "population_change": 907.3950000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 57,
+  "population_2022": 8037,
+  "population_2046": 8754.367,
+  "population_change": 717.3670000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 58,
+  "population_2022": 7995,
+  "population_2046": 8772.967,
+  "population_change": 777.9670000000006
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 59,
+  "population_2022": 7669,
+  "population_2046": 8359.133,
+  "population_change": 690.1329999999998
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 60,
+  "population_2022": 7298,
+  "population_2046": 8151.017,
+  "population_change": 853.0169999999998
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 61,
+  "population_2022": 7022,
+  "population_2046": 7961.204,
+  "population_change": 939.2039999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 62,
+  "population_2022": 6711,
+  "population_2046": 7635.916,
+  "population_change": 924.9160000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 63,
+  "population_2022": 6553,
+  "population_2046": 7575.938,
+  "population_change": 1022.9380000000001
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 64,
+  "population_2022": 6182,
+  "population_2046": 7440.068,
+  "population_change": 1258.0680000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 65,
+  "population_2022": 5967,
+  "population_2046": 7466.269,
+  "population_change": 1499.2690000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 66,
+  "population_2022": 5661,
+  "population_2046": 7243.445,
+  "population_change": 1582.4449999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 67,
+  "population_2022": 5425,
+  "population_2046": 6905.763,
+  "population_change": 1480.763
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 68,
+  "population_2022": 5228,
+  "population_2046": 6428.617,
+  "population_change": 1200.6170000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 69,
+  "population_2022": 5215,
+  "population_2046": 6168.228,
+  "population_change": 953.2280000000001
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 70,
+  "population_2022": 4974,
+  "population_2046": 6106.637,
+  "population_change": 1132.6369999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 71,
+  "population_2022": 4907,
+  "population_2046": 6022.608,
+  "population_change": 1115.6080000000002
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 72,
+  "population_2022": 5012,
+  "population_2046": 5967.991,
+  "population_change": 955.991
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 73,
+  "population_2022": 5242,
+  "population_2046": 6090.573,
+  "population_change": 848.5730000000003
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 74,
+  "population_2022": 5363,
+  "population_2046": 6103.932,
+  "population_change": 740.9319999999998
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 75,
+  "population_2022": 5955,
+  "population_2046": 6096.627,
+  "population_change": 141.6270000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 76,
+  "population_2022": 4456,
+  "population_2046": 5783.141,
+  "population_change": 1327.1409999999996
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 77,
+  "population_2022": 4224,
+  "population_2046": 5788.783,
+  "population_change": 1564.7830000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 78,
+  "population_2022": 4291,
+  "population_2046": 5770.719,
+  "population_change": 1479.719
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 79,
+  "population_2022": 3896,
+  "population_2046": 5796.882,
+  "population_change": 1900.8819999999996
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 80,
+  "population_2022": 3427,
+  "population_2046": 5564.755,
+  "population_change": 2137.755
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 81,
+  "population_2022": 2860,
+  "population_2046": 5434.192,
+  "population_change": 2574.192
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 82,
+  "population_2022": 3074,
+  "population_2046": 5235.352,
+  "population_change": 2161.352
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 83,
+  "population_2022": 2837,
+  "population_2046": 4914.426,
+  "population_change": 2077.4260000000004
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 84,
+  "population_2022": 2729,
+  "population_2046": 4556.287,
+  "population_change": 1827.2870000000003
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 85,
+  "population_2022": 2426,
+  "population_2046": 4195.387,
+  "population_change": 1769.3869999999997
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 86,
+  "population_2022": 2224,
+  "population_2046": 3838.84,
+  "population_change": 1614.8400000000001
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 87,
+  "population_2022": 1974,
+  "population_2046": 3509.332,
+  "population_change": 1535.3319999999999
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 88,
+  "population_2022": 1621,
+  "population_2046": 3114.31,
+  "population_change": 1493.31
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": 89,
+  "population_2022": 1473,
+  "population_2046": 2774.401,
+  "population_change": 1301.4009999999998
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": "90 and over",
+  "population_2022": 5796,
+  "population_2046": 12808.083,
+  "population_change": 7012.0830000000005
+},{
+  "AREA_NAME": "Buckinghamshire",
+  "AGE_GROUP": "All ages",
+  "population_2022": 560688,
+  "population_2046": 638611.503,
+  "population_change": 77923.50300000003
+}]

@@ -1,0 +1,39 @@
+[{
+  "_id": {
+    "$oid": "6b0fc3eefa5f4a951c81cc60"
+  },
+  "Question": "Formal volunteering at least once a month in the last 12 months",
+  "Response Breakdown": "Total (yes)",
+  "Change between 2024/25 and 2025/26": "Increase",
+  "Percentage 2025/26 (%)": 18.2206967648124,
+  "Lower Estimate percentage 2025/26 (%)": 18.0102201359457,
+  "Upper Estimate percentage 2025/26 (%)": 18.4330801287551,
+  "Number of respondents 2025/26": 38879,
+  "Unweighted Base - number of people aged 16 and over 2025/26": 192244,
+  "Percentage 2024/25 (%)": 16.5409887215642,
+  "Lower Estimate percentage 2024/25 (%)": 16.3244854196486,
+  "Upper Estimate percentage 2024/25 (%)": 16.7597882744491,
+  "Number of respondents 2024/25": 34273,
+  "Unweighted Base - number of people aged 16 and over 2024/25": 177749
+},{
+  "_id": {
+    "$oid": "6b0fc3eefa5f4a951c81cc85"
+  },
+  "Question": "Local authority district",
+  "Response Breakdown": "Buckinghamshire",
+  "Change between 2024/25 and 2025/26": "No Change",
+  "Percentage 2025/26 (%)": 19.2582285199912,
+  "Lower Estimate percentage 2025/26 (%)": 16.9418566478444,
+  "Upper Estimate percentage 2025/26 (%)": 21.8081501324422,
+  "Number of respondents 2025/26": 293,
+  "Unweighted Base - number of people aged 16 and over 2025/26": 1324,
+  "Percentage 2024/25 (%)": 18.6983713937189,
+  "Lower Estimate percentage 2024/25 (%)": 16.0681288362773,
+  "Upper Estimate percentage 2024/25 (%)": 21.6481163890469,
+  "Number of respondents 2024/25": 217,
+  "Unweighted Base - number of people aged 16 and over 2024/25": 957,
+  "LAD25 code": "E06000060",
+  "ITL2 name": "Berkshire, Buckinghamshire and Oxfordshire",
+  "ITL2 code": "TLJ1",
+  "ITL1 name": "South East"
+}]
